@@ -8,7 +8,7 @@
 ```sql
 SELECT flight_number, departure_city, arrival_city 
 FROM flights 
-WHERE departure_city = 'Москва';
+WHERE departure_city = 'Москва';```
 
 
 ## Запрос 2: Поиск пассажиров с ценой билета дороже 5000 рублей
@@ -16,7 +16,7 @@ WHERE departure_city = 'Москва';
 ```sql
 SELECT first_name, last_name, ticket_price 
 FROM passengers 
-WHERE ticket_price > 5000;
+WHERE ticket_price > 5000;```
 
 
 ##Запрос 3: Сортировка пассажиров по убыванию стоимости билета
@@ -24,4 +24,4 @@ WHERE ticket_price > 5000;
 ```sql
 SELECT first_name, last_name, ticket_price 
 FROM passengers 
-ORDER BY ticket_price DESC;
+ORDER BY ticket_price DESC;```
