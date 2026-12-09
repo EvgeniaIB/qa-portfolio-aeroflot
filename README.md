@@ -13,7 +13,3 @@
 - Markdown (оформление документации).
 - pgAdmin (работа с SQL).
 - Git / GitHub.
-
-## Контакты:
-- Email: evgenia.chika.55@gmail.com
-- Telegram: @Evgenia046
